@@ -44,3 +44,9 @@ This is where all of my stuff will go!
 ##### For this assignment, we had to code a hangman game. Our biggest problem was figuring out how to make the program save letters that were already guessed and we solved this by using and "enumerate" function. At the very end, we also couldn't figure out how to make the program stop once the full word was guessed. The solution was simple though and all we had to had was a "sys.exit()."
 ## Code
 ##### [https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/hangman.py]
+
+## GPIO Pins Bash
+### Lessons Learned
+##### Using Bash, we had to code two Led's to blink 10 times and then stop.
+## Code
+##### [https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Scripts/Bash.sh]
