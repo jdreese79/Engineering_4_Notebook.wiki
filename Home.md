@@ -42,16 +42,24 @@ This is where all of my stuff will go!
 ## Hangman
 ### Lessons Learned
 ##### For this assignment, we had to code a hangman game. Our biggest problem was figuring out how to make the program save letters that were already guessed and we solved this by using and "enumerate" function. At the very end, we also couldn't figure out how to make the program stop once the full word was guessed. The solution was simple though and all we had to had was a "sys.exit()."
-## Code
+### Code
 ##### [https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/hangman.py]
 
 ## GPIO Pins Bash
 ### Lessons Learned
 ##### Using Bash, we had to code two Led's to blink 10 times and then stop.
-## Code
+### Code
 ##### [https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Scripts/Bash.sh]
 
 ## GPIO Pins Python
 ### Lessons Learned
 ##### This assignment was pretty straightforward. All we had to do was blink two LED's using python. It took us only a couple minutes to complete.
-## 
+### Code
+##### [https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/GPIOpython.py]
+
+## GPIO Pins- SSH
+### Lessons Learned
+##### Once again, this assignment took us less than a class period to complete. We just had to turn on and off the two LED's using a separate computer that connects to the pi's IP adresss.
+### Code
+##### [Directions for this assignment]
+(https://cvilleschools.instructure.com/courses/24257/assignments/135605?module_item_id=395037)
