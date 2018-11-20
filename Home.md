@@ -50,3 +50,8 @@ This is where all of my stuff will go!
 ##### Using Bash, we had to code two Led's to blink 10 times and then stop.
 ## Code
 ##### [https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Scripts/Bash.sh]
+
+## GPIO Pins Python
+### Lessons Learned
+##### This assignment was pretty straightforward. All we had to do was blink two LED's using python. It took us only a couple minutes to complete.
+## 
