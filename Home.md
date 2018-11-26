@@ -63,3 +63,21 @@ This is where all of my stuff will go!
 ### Code
 ##### 
 [Directions for this assignment](https://cvilleschools.instructure.com/courses/24257/assignments/135605?module_item_id=395037)
+
+## Hello Flask
+### Lessons Learned
+##### This point of this assigmnet was to create a webpage using our pi and then be able to access it from a different computer. The directions were very straightforward so it didn't take us very long.
+### Code
+##### [Directions for this assignment](https://cvilleschools.instructure.com/courses/24257/assignments/135608?module_item_id=395038)
+
+## GPIO Pins Flask
+### Lessons Learned
+##### Using CSS, we had to design an HTML web page that controls two LED's. We ran into a lot of trouble while completing this assignment so it took us a little but longer than the others. We realized that the we had to make another file for the CSS edits and also that we had to completely refresh the web page in order to see the changes we were making to the code.
+### Codes
+##### [Files holding all the related codes for GPIO Pins Flask](https://github.com/jdreese79/Engineering_4_Notebook/tree/master/Python/Flask/gpio)
+
+## GPIO Pins 12C
+### Lessons Learned
+##### For this assignment we had to wire an accelerometer and a display on our breadboard and then code a python program that displays the x,y, and z accelerations on the display.
+### Code
+##### [GPIO Pins 12C Code](https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/GPIOpython.py)
