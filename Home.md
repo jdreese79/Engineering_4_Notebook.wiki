@@ -87,3 +87,9 @@ This is where all of my stuff will go!
 ##### We had a bit of trouble completing this assignment. We had to use the data from the accelerometer and display it graphically on a display. We then had to make the program run automatically at startup and be powered by a battery and not the outlet. We thought that the hardest part of the assignment would be making it "headless" but we later realized the graph was the harder part. We decided to make a running line graph that plots time versus x acceleration. We also never could figure out how to rotate the text on the y axis. Getting the pi to be run at startup was pretty straightforward once we found explicit instructions on how to do so.
 ### Code
 ##### [Headless code](https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/headless.py)
+
+## Pi Camera
+### lessons Learned
+##### This assignment was split into three parts: a camera that opens a display window then shuts off after five seconds, a camera that shuffles through different effects and then picks five to save to the pi desktop, and then a camera that records 10 seconds of video and saves it to the pi desktop. Making all three of these programs was much simpler than expected and google helped a lot. We finished the code part of this assignment relatively fast, though converting the video to ".mp4" took a while because the update had to download.
+### Code
+##### [camera_test01]() [camera_test02]() [camera_test03]()
