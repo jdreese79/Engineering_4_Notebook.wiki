@@ -89,9 +89,15 @@ This is where all of my stuff will go!
 ##### [Headless code](https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/headless.py)
 
 ## Pi Camera
-### lessons Learned
+### Lessons Learned
 ##### This assignment was split into three parts: a camera that opens a display window then shuts off after five seconds, a camera that shuffles through different effects and then picks five to save to the pi desktop, and then a camera that records 10 seconds of video and saves it to the pi desktop. Making all three of these programs was much simpler than expected and google helped a lot. We finished the code part of this assignment relatively fast, though converting the video to ".mp4" took a while because the update had to download.
 ### Code
 ##### [camera_test01](https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/camera_test01.py) 
 ##### [camera_test02](https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/camera_test02.py)
 ##### [camera_test03](https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/camera_test03.py)
+
+## Hack Your Stuff
+### Lessons Learned
+##### We learned how to hack alarms and control them ourselves using the pi. The difficult part of this assignment was figuring out we had to use a transistor to control the voltage being sent to the speaker.
+### Code
+##### [Hack Your Stuff Code](https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/hackyourstuff.py) 
