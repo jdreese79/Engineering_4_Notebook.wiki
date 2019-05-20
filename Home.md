@@ -101,3 +101,11 @@ This is where all of my stuff will go!
 ##### We learned how to hack alarms and control them ourselves using the pi. The difficult part of this assignment was figuring out we had to use a transistor to control the voltage being sent to the speaker.
 ### Code
 ##### [Hack Your Stuff Code](https://github.com/jdreese79/Engineering_4_Notebook/blob/master/Python/hackyourstuff.py) 
+
+## 5 Tips for Engineering 4
+
+1. git commit
+2. git push
+3. Don't be afraid to ask for help
+4. Wear safety goggles when using power tools
+5. Have fun!
